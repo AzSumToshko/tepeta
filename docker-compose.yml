@@ -1,0 +1,34 @@
+# Option A (simplest): app + Caddy with automatic HTTPS (needs a domain pointing to this machine, ports 80/443 open)
+#   1. cp .env.example .env  and set PUBLIC_URL / VAPID_SUBJECT
+#   2. edit Caddyfile -> your domain
+#   3. docker compose up -d
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+    volumes:
+      - ./storage:/data
+    expose:
+      - "3000"
+    ports:
+      - "127.0.0.1:${HOST_PORT:-3000}:3000"   # also reachable locally (e.g. for a Cloudflare/Tailscale tunnel)
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    profiles: ["caddy"]          # start with: docker compose --profile caddy up -d
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on: [app]
+
+volumes:
+  caddy_data:
+  caddy_config:

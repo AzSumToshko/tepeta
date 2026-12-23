@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Tepeta app icon</title>
+  <desc id="desc">Seven rounded hills gather around a confirmed plan.</desc>
+  <rect width="512" height="512" fill="#FF5A3D"/>
+  <g fill="#FFF3DC">
+    <rect x="218" y="78" width="76" height="154" rx="38"/>
+    <rect x="218" y="78" width="76" height="154" rx="38" transform="rotate(51.4286 256 256)"/>
+    <rect x="218" y="78" width="76" height="154" rx="38" transform="rotate(102.8571 256 256)"/>
+    <rect x="218" y="78" width="76" height="154" rx="38" transform="rotate(154.2857 256 256)"/>
+    <rect x="218" y="78" width="76" height="154" rx="38" transform="rotate(205.7143 256 256)"/>
+    <rect x="218" y="78" width="76" height="154" rx="38" transform="rotate(257.1429 256 256)"/>
+    <rect x="218" y="78" width="76" height="154" rx="38" transform="rotate(308.5714 256 256)"/>
+  </g>
+  <circle cx="256" cy="256" r="92" fill="#0B1020"/>
+  <path d="M211 257l29 29 62-67" fill="none" stroke="#4CF2B1" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

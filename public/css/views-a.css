@@ -1,0 +1,76 @@
+/* View-specific styles (a): new-event, free, polls, money. Uses tokens from app.css only. */
+
+/* App-bar title that fades in once the large page title scrolls away */
+.appbar .va-bar-title { opacity: 0; transform: translateY(4px); transition: opacity var(--dur), transform var(--dur) var(--ease); display: inline-block; }
+.appbar.scrolled .va-bar-title { opacity: 1; transform: none; }
+
+/* fields side by side shouldn't inherit the stacked-field margin */
+.grid-2 > .field + .field { margin-top: 0; }
+
+/* sticky primary action at the bottom of long forms */
+.va-footer {
+  position: sticky; bottom: calc(var(--tabbar-h) + var(--safe-b)); z-index: 5;
+  margin: var(--s-6) calc(var(--s-4) * -1) 0; padding: var(--s-3) var(--s-4);
+  background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: saturate(1.6) blur(18px); -webkit-backdrop-filter: saturate(1.6) blur(18px);
+  border-top: 1px solid var(--border);
+}
+@media (min-width: 1000px) { .va-footer { bottom: 0; } }
+
+/* ---------- new plan ---------- */
+.ne-emoji { width: 56px; height: 56px; flex: none; border-radius: 16px; border: 0; background: var(--surface-2); font-size: 28px; line-height: 1; display: grid; place-items: center; transition: background var(--dur), transform 120ms var(--ease); }
+.ne-emoji:hover { background: var(--surface-3); }
+.ne-emoji:active { transform: scale(.95); }
+input.input.ne-title { height: 56px; font-size: 18px; font-weight: 600; letter-spacing: -.01em; }
+.emoji-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: 6px; }
+.emoji-grid button { height: 52px; border-radius: 12px; border: 1.5px solid transparent; background: var(--surface-2); font-size: 26px; line-height: 1; display: grid; place-items: center; }
+.emoji-grid button:hover { background: var(--surface-3); }
+.emoji-grid button.active { border-color: var(--primary); background: var(--primary-soft); }
+.ne-place { display: flex; align-items: center; gap: var(--s-3); padding: 10px 6px 10px 12px; border-radius: var(--r-md); background: var(--surface-2); }
+.ne-card-head { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); margin-bottom: var(--s-3); }
+.ne-card-head .ne-seg { width: 220px; flex: none; }
+@media (max-width: 380px) { .ne-card-head { flex-direction: column; align-items: stretch; } .ne-card-head .ne-seg { width: auto; } }
+
+/* ---------- free days ---------- */
+.day-row .va-day { line-height: 1.2; }
+.day-row .va-day .wd { font-size: 13.5px; font-weight: 650; }
+.day-row .va-day .dn { font-size: 12px; color: var(--text-3); }
+.day-row.today .va-day .wd::after { content: ''; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--primary); margin-left: 5px; vertical-align: middle; }
+.va-day-main { display: flex; flex-direction: column; gap: 6px; min-width: 0; background: none; border: 0; padding: 4px 0; text-align: left; color: inherit; border-radius: var(--r-sm); }
+.va-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--text-2); }
+.va-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.va-legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+
+/* ---------- polls ---------- */
+.poll-opt {
+  position: relative; overflow: hidden; display: flex; align-items: center; gap: var(--s-3); width: 100%; min-height: 50px; padding: 10px 12px 10px 14px;
+  border-radius: var(--r-md); border: 1.5px solid var(--border-strong); background: var(--surface); color: var(--text); text-align: left;
+  transition: border-color var(--dur), transform 120ms var(--ease);
+}
+.poll-opt + .poll-opt { margin-top: var(--s-2); }
+.poll-opt:not(:disabled):hover { border-color: var(--text-3); }
+.poll-opt:not(:disabled):active { transform: scale(.99); }
+.poll-opt:disabled { cursor: default; }
+.poll-opt > * { position: relative; }
+.poll-opt .fill { position: absolute; inset: 0 auto 0 0; background: var(--surface-2); transition: width .35s var(--ease); }
+.poll-opt.lead .fill { background: var(--success-soft); }
+.poll-opt.mine { border-color: var(--primary); }
+.poll-opt .label { flex: 1; min-width: 0; font-weight: 550; overflow-wrap: anywhere; }
+.poll-opt .pct { min-width: 38px; text-align: right; font-weight: 650; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+.poll-check { width: 22px; height: 22px; flex: none; border-radius: 50%; border: 1.5px solid var(--border-strong); display: grid; place-items: center; color: transparent; background: var(--surface); }
+.poll-check.multi { border-radius: 7px; }
+.poll-opt.mine .poll-check { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+
+/* ---------- money ---------- */
+.balance { text-align: center; padding: var(--s-6) var(--s-4); }
+.balance .amount { font-size: 40px; line-height: 1.1; font-weight: 750; letter-spacing: -.03em; font-variant-numeric: tabular-nums; margin-top: 6px; }
+.balance .amount.pos { color: var(--success); }
+.balance .amount.neg { color: var(--danger); }
+.field .input-icon > input.amount-input:not([type=checkbox]):not([type=radio]) { height: 56px; font-size: 22px; font-weight: 700; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.va-split-chip .avatar { margin-left: -6px; }
+.chip:disabled { opacity: .45; pointer-events: none; }
+.va-dim { opacity: .65; }
+.va-day-main > .row { overflow: hidden; }
+.input-group > .icon-btn { align-self: center; }
+.poll-opt.mine:not(:disabled):hover { border-color: var(--primary); }
+/* sheet content must not widen the sheet past the viewport (nowrap rows, long <select> options) */
+.va-fit { contain: inline-size; }

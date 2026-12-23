@@ -1,0 +1,6352 @@
+[
+  {
+    "id": "cinema-city-plovdiv",
+    "name": {
+      "bg": "Синема Сити Пловдив",
+      "en": "Cinema City Plovdiv"
+    },
+    "category": "cinema",
+    "tags": [
+      "indoor",
+      "night",
+      "rainy-day",
+      "date",
+      "big-group",
+      "cheap",
+      "chill"
+    ],
+    "description": {
+      "bg": "Най-големият мултиплекс в града – 11 зали, включително 4DX с движещи се седалки. Лесно хващате късна прожекция след мола.",
+      "en": "The city's biggest multiplex – 11 screens including a 4DX hall with moving seats. Easy late screening after the mall."
+    },
+    "address": "ул. Перущица 8 (Мол Пловдив)",
+    "lat": 42.141323,
+    "lng": 24.719456,
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Прожекции обикновено от 11:00, последна около 22:30–23:00",
+      "en": "Screenings usually from 11:00, last start around 22:30–23:00"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "2D ~9 €, в четвъртък 5 €; 4DX ~13 €",
+      "en": "2D ~€9, Thursdays €5; 4DX ~€13"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 32 273 000",
+    "website": "https://www.cinemacity.bg/cinemas/plovdiv/1262",
+    "verified": "web"
+  },
+  {
+    "id": "cineland-markovo-tepe",
+    "name": {
+      "bg": "Синеленд Марково тепе",
+      "en": "Cineland Markovo Tepe"
+    },
+    "category": "cinema",
+    "tags": [
+      "indoor",
+      "night",
+      "rainy-day",
+      "date",
+      "big-group",
+      "cheap",
+      "chill"
+    ],
+    "description": {
+      "bg": "Обновеното кино в Марково тепе (бивше Кино Арена) с IMAX, ScreenX и VIP зала, която може да наемете само за компанията.",
+      "en": "The renovated cinema in Markovo Tepe mall (ex Kino Arena) with IMAX, ScreenX and a VIP hall you can rent for your crew."
+    },
+    "address": "бул. Руски 54 (Мол Марково тепе, ет. 2–3)",
+    "lat": 42.141202,
+    "lng": 24.740888,
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Програмата излиза в сряда; часовете са ориентировъчни",
+      "en": "Programme published on Wednesdays; hours are approximate"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "2D ~8,50 €, пон. и ср. 5,50 €; IMAX ~10,50 €",
+      "en": "2D ~€8.50, Mon & Wed €5.50; IMAX ~€10.50"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 2 412 12 21",
+    "website": "https://cineland.bg",
+    "verified": "estimate"
+  },
+  {
+    "id": "kino-eccoplexx",
+    "name": {
+      "bg": "Кино Екоплекс",
+      "en": "Kino Eccoplexx"
+    },
+    "category": "cinema",
+    "tags": [
+      "indoor",
+      "night",
+      "rainy-day",
+      "date",
+      "cheap",
+      "chill"
+    ],
+    "description": {
+      "bg": "Малко квартално кино с 4 зали и зала с релакс седалки – по-евтино и по-спокойно от моловете.",
+      "en": "Small neighbourhood cinema with 4 halls and a recliner hall – cheaper and calmer than the malls."
+    },
+    "address": "бул. 6-ти септември 128",
+    "lat": 42.14851,
+    "lng": 24.73809,
+    "hours": {
+      "mon": [
+        [
+          "13:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "13:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "13:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "13:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "13:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "13:00",
+          "24:00"
+        ]
+      ],
+      "sun": [
+        [
+          "13:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Прожекции приблизително от обяд до ~22:00 (последен старт)",
+      "en": "Screenings roughly from midday to ~22:00 (last start)"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~5–8 € билет",
+      "en": "~€5–8 per ticket"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 32 644 004",
+    "website": "https://kinoeccoplexx.com",
+    "verified": "estimate"
+  },
+  {
+    "id": "lucky-dom-na-kinoto",
+    "name": {
+      "bg": "ЛЪКИ Дом на киното",
+      "en": "Lucky House of Cinema"
+    },
+    "category": "cinema",
+    "tags": [
+      "indoor",
+      "night",
+      "rainy-day",
+      "date",
+      "cheap",
+      "chill"
+    ],
+    "description": {
+      "bg": "Артхаус кино в центъра – европейско и независимо кино, фестивали и специални прожекции.",
+      "en": "Art-house cinema in the centre – European and indie films, festivals and special screenings."
+    },
+    "address": "ул. Гладстон 1",
+    "lat": 42.142409,
+    "lng": 24.745294,
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Прожекциите са основно вечер; проверете програмата",
+      "en": "Mostly evening screenings; check the programme"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~6–8 € билет",
+      "en": "~€6–8 per ticket"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 88 920 0601",
+    "website": "https://kinolucky.com",
+    "verified": "estimate"
+  },
+  {
+    "id": "ice-park-plovdiv",
+    "name": {
+      "bg": "Ледена пързалка „Ice Park“ – Централен площад",
+      "en": "Ice Park Plovdiv – Central Square ice rink"
+    },
+    "category": "ice-skating",
+    "tags": [
+      "outdoor",
+      "night",
+      "winter",
+      "active",
+      "big-group",
+      "date"
+    ],
+    "description": {
+      "bg": "Зимната пързалка пред Централна поща – класика за декемврийска вечер с приятели, с греяно вино от коледния базар до нея.",
+      "en": "The winter rink in front of the Central Post Office – a December-night classic, with mulled wine from the Christmas market next door."
+    },
+    "address": "пл. Централен (пред Централна поща)",
+    "lat": 42.1428,
+    "lng": 24.7496,
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "2-часови сесии: 11–13, 14–16, 17–19, 20–22 ч. Сезон 2026/27: 10.12 – 17.01",
+      "en": "2-hour sessions: 11–13, 14–16, 17–19, 20–22. 2026/27 season: 10 Dec – 17 Jan"
+    },
+    "seasonal": {
+      "from": "12-10",
+      "to": "01-17"
+    },
+    "price": 2,
+    "priceNote": {
+      "bg": "13 € сесия + 5 € кънки",
+      "en": "€13 per session + €5 skate rental"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "https://icepark.bg/plovdiv",
+    "verified": "web"
+  },
+  {
+    "id": "excalibur-bowling",
+    "name": {
+      "bg": "Боулинг център Ескалибур",
+      "en": "Excalibur Bowling"
+    },
+    "category": "bowling",
+    "tags": [
+      "indoor",
+      "night",
+      "rainy-day",
+      "big-group",
+      "drinks",
+      "cheap"
+    ],
+    "description": {
+      "bg": "Единственият истински боулинг в Пловдив – 8 писти, билярд и бар. Идеален за отборно съревнование вечер.",
+      "en": "Plovdiv's only proper bowling alley – 8 lanes plus billiards and a bar. Perfect for a team showdown at night."
+    },
+    "address": "бул. Санкт Петербург (до стадион Локомотив)",
+    "lat": 42.13698,
+    "lng": 24.768928,
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Непълнолетни без придружител – до 22:00",
+      "en": "Unaccompanied minors not allowed after 22:00"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~19 € на писта/час (≈4–5 € на човек)",
+      "en": "~€19 per lane/hour (≈€4–5 per person)"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 89 990 7992",
+    "website": "https://excalibur-bg.com/",
+    "verified": "web"
+  },
+  {
+    "id": "8-ball-club",
+    "name": {
+      "bg": "Билярд клуб 8 Ball Club",
+      "en": "8 Ball Club"
+    },
+    "category": "billiards",
+    "tags": [
+      "indoor",
+      "night",
+      "rainy-day",
+      "drinks",
+      "cheap",
+      "kids-free"
+    ],
+    "description": {
+      "bg": "Голям билярден клуб в Кършияка с пул, снукър и дартс – отворен до 3 сутринта.",
+      "en": "Big billiards club in Karshiyaka with pool, snooker and darts – open until 3 am."
+    },
+    "address": "бул. Марица 81А, ет. 2",
+    "lat": 42.15482,
+    "lng": 24.744521,
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "03:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~5–8 € на маса/час",
+      "en": "~€5–8 per table/hour"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 87 878 6478",
+    "website": "",
+    "verified": "web"
+  },
+  {
+    "id": "9-ball-club-kapana",
+    "name": {
+      "bg": "Билярд клуб 9 Ball (Boogie Café)",
+      "en": "9 Ball Club Kapana (Boogie Café)"
+    },
+    "category": "billiards",
+    "tags": [
+      "indoor",
+      "night",
+      "rainy-day",
+      "drinks",
+      "cheap",
+      "kids-free"
+    ],
+    "description": {
+      "bg": "Билярд в сърцето на Капана – игра или две преди или след баровете наоколо.",
+      "en": "Pool tables right in Kapana – a game or two before or after the bars around."
+    },
+    "address": "ул. Атанас Самоковеца 9",
+    "lat": 42.14965,
+    "lng": 24.7479,
+    "hours": {
+      "mon": [
+        [
+          "15:00",
+          "02:30"
+        ]
+      ],
+      "tue": [
+        [
+          "15:00",
+          "02:30"
+        ]
+      ],
+      "wed": [
+        [
+          "15:00",
+          "02:30"
+        ]
+      ],
+      "thu": [
+        [
+          "15:00",
+          "02:30"
+        ]
+      ],
+      "fri": [
+        [
+          "15:00",
+          "02:30"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:30"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:30"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~5–8 € на маса/час",
+      "en": "~€5–8 per table/hour"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 878 880 700",
+    "website": "https://www.facebook.com/BoogieCafeBilliars9ball",
+    "verified": "web"
+  },
+  {
+    "id": "daisy-billiards",
+    "name": {
+      "bg": "Билярд клуб Дейзи",
+      "en": "Daisy Billiards Club"
+    },
+    "category": "billiards",
+    "tags": [
+      "indoor",
+      "night",
+      "rainy-day",
+      "drinks",
+      "cheap"
+    ],
+    "description": {
+      "bg": "Квартален билярд клуб в Южен с 4 маси и зали за пушачи и непушачи – спокойна игра без тълпи.",
+      "en": "Neighbourhood billiards club in Yuzhen with 4 tables and smoking/non-smoking rooms – a quiet game without crowds."
+    },
+    "address": "ул. Кичево 60",
+    "lat": 42.125242,
+    "lng": 24.748339,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "24:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~5 € на маса/час",
+      "en": "~€5 per table/hour"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 32 693 929",
+    "website": "",
+    "verified": "estimate"
+  },
+  {
+    "id": "timescape-center",
+    "name": {
+      "bg": "TimeScape – ескейп стая (Цар Асен)",
+      "en": "TimeScape Escape Room (Tsar Asen)"
+    },
+    "category": "escape-room",
+    "tags": [
+      "indoor",
+      "rainy-day",
+      "booking",
+      "active",
+      "date"
+    ],
+    "description": {
+      "bg": "Стаята „Пясъците на времето“ – 60 минути пъзели за отбор от 2 до 6 души, близо до центъра.",
+      "en": "The 'Sands of Time' room – 60 minutes of puzzles for teams of 2–6, close to the centre."
+    },
+    "address": "ул. Цар Асен 13, ет. 2",
+    "lat": 42.139428,
+    "lng": 24.75061,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Само с резервация",
+      "en": "Booking only"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "~13–20 € на човек",
+      "en": "~€13–20 per person"
+    },
+    "indoor": true,
+    "bookingRequired": true,
+    "phone": "+359 87 701 0078",
+    "website": "https://timescape.bg/",
+    "verified": "web"
+  },
+  {
+    "id": "timescape-flavia",
+    "name": {
+      "bg": "TimeScape – ескейп стаи (Бизнес парк Флавия)",
+      "en": "TimeScape Escape Rooms (Flavia Business Park)"
+    },
+    "category": "escape-room",
+    "tags": [
+      "indoor",
+      "rainy-day",
+      "booking",
+      "active",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Още стаи на TimeScape – „Див запад“ и „Lost Tiki“; две стаи паралелно позволяват голяма група да се раздели и състезава.",
+      "en": "More TimeScape rooms – 'Wild West' and 'Lost Tiki'; two rooms in parallel let a bigger group split up and compete."
+    },
+    "address": "бул. Цар Борис III Обединител 179",
+    "lat": 42.12026,
+    "lng": 24.756398,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Само с резервация",
+      "en": "Booking only"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "~13–20 € на човек",
+      "en": "~€13–20 per person"
+    },
+    "indoor": true,
+    "bookingRequired": true,
+    "phone": "+359 87 701 0078",
+    "website": "https://timescape.bg/",
+    "verified": "web"
+  },
+  {
+    "id": "escape-zone",
+    "name": {
+      "bg": "Escape Zone",
+      "en": "Escape Zone"
+    },
+    "category": "escape-room",
+    "tags": [
+      "indoor",
+      "rainy-day",
+      "booking",
+      "active",
+      "date"
+    ],
+    "description": {
+      "bg": "Две стаи – „Алхимикът“ и „Тайната на професора“, по 60 минути за 2–6 играчи, до Марково тепе.",
+      "en": "Two rooms – 'The Alchemist' and 'The Professor's Secret', 60 minutes for 2–6 players, near Markovo Tepe mall."
+    },
+    "address": "бул. Руски 48",
+    "lat": 42.147121,
+    "lng": 24.740611,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Само с онлайн резервация",
+      "en": "Online booking only"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "40 € за 2, 60 € за 4, 80 € за 6 души",
+      "en": "€40 for 2, €60 for 4, €80 for 6 players"
+    },
+    "indoor": true,
+    "bookingRequired": true,
+    "phone": "+359 899 887 807",
+    "website": "https://escapezone.bg",
+    "verified": "web"
+  },
+  {
+    "id": "marmalad-karaoke",
+    "name": {
+      "bg": "Мармалад – караоке петък",
+      "en": "Marmalad – Friday karaoke"
+    },
+    "category": "karaoke",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "big-group",
+      "kids-free"
+    ],
+    "description": {
+      "bg": "Бар-клуб в Капана с караоке вечер в петък – пеене до късно с цялата компания.",
+      "en": "Bar-club in Kapana with a Friday karaoke night – sing until late with the whole crew."
+    },
+    "address": "ул. Братя Пулеви 3",
+    "lat": 42.150076,
+    "lng": 24.747953,
+    "hours": {
+      "mon": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Караоке обикновено в петък вечер; часовете са ориентировъчни",
+      "en": "Karaoke usually on Friday nights; hours are approximate"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Вход свободен, напитки ~4–8 €",
+      "en": "Free entry, drinks ~€4–8"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 898 653 753",
+    "website": "",
+    "verified": "estimate"
+  },
+  {
+    "id": "no-sense-karaoke",
+    "name": {
+      "bg": "No Sense – караоке",
+      "en": "No Sense – karaoke bar"
+    },
+    "category": "karaoke",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "cheap",
+      "kids-free"
+    ],
+    "description": {
+      "bg": "Малък бар в Капана, известен с караоке вечерите си – свободен вход и много смях.",
+      "en": "Small Kapana bar known for its karaoke nights – free entry and lots of laughs."
+    },
+    "address": "ул. Евлоги Георгиев 5",
+    "lat": 42.149273,
+    "lng": 24.748092,
+    "hours": {
+      "mon": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "18:00",
+          "02:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Караоке традиционно в четвъртък от 19:00 – проверете във Facebook",
+      "en": "Karaoke traditionally on Thursdays from 19:00 – check Facebook"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Вход свободен, напитки ~4–8 €",
+      "en": "Free entry, drinks ~€4–8"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 89 673 8654",
+    "website": "",
+    "verified": "estimate"
+  },
+  {
+    "id": "cooldown-gaming-pub",
+    "name": {
+      "bg": "CoolDown Gaming Pub",
+      "en": "CoolDown Gaming Pub"
+    },
+    "category": "board-games",
+    "tags": [
+      "indoor",
+      "night",
+      "rainy-day",
+      "drinks",
+      "food",
+      "chill",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Пъб с настолни игри, PS5, Xbox, VR и джага, плюс бургери и 40+ бири – идеален за дълга вечер с игри.",
+      "en": "Pub with board games, PS5, Xbox, VR and table football, plus burgers and 40+ beers – made for a long games night."
+    },
+    "address": "ул. Гладстон 1",
+    "lat": 42.142583,
+    "lng": 24.74517,
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "01:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "01:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "01:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "01:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "01:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "01:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Понеделник – затворено",
+      "en": "Closed Mondays"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Игрите са в заведението, напитки ~3–6 €",
+      "en": "Games on site, drinks ~€3–6"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 87 833 3969",
+    "website": "https://cooldown.bg",
+    "verified": "osm"
+  },
+  {
+    "id": "nexus-esports",
+    "name": {
+      "bg": "NEXUS Games – eSports център",
+      "en": "NEXUS Games eSports Centre"
+    },
+    "category": "gaming",
+    "tags": [
+      "indoor",
+      "night",
+      "rainy-day",
+      "cheap",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Гейминг клуб с мощни компютри и PS5 – LAN вечер с приятели или турнир за целия отбор.",
+      "en": "Gaming club with high-end PCs and PS5 – a LAN night with friends or a tournament for the whole squad."
+    },
+    "address": "ул. Иван Вазов 2",
+    "lat": 42.141205,
+    "lng": 24.749335,
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Часовете са ориентировъчни; възможна резервация за отбори",
+      "en": "Hours are approximate; team bookings possible"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~2–4 € на час на компютър",
+      "en": "~€2–4 per hour per PC"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 876 253 737",
+    "website": "https://nexus-esports.com",
+    "verified": "estimate"
+  },
+  {
+    "id": "momentum-climbing",
+    "name": {
+      "bg": "Momentum – зала за катерене",
+      "en": "Momentum Indoor Climbing"
+    },
+    "category": "climbing",
+    "tags": [
+      "indoor",
+      "active",
+      "rainy-day",
+      "winter",
+      "date"
+    ],
+    "description": {
+      "bg": "Новата зала за катерене в Панаира – боулдър, катерене с въже и скоростна стена, с инструктаж за начинаещи.",
+      "en": "The new climbing gym at the Fairgrounds – bouldering, lead and a speed wall, with intro sessions for beginners."
+    },
+    "address": "Международен панаир Пловдив, Палата 14, бул. България",
+    "lat": 42.158845,
+    "lng": 24.755697,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Начинаещите минават задължителен инструктаж",
+      "en": "Beginners need an induction first"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "Дневна карта ~16 €, сутрешна ~10 €, обувки ~7 €",
+      "en": "Day pass ~€16, early access ~€10, shoes ~€7"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 885 688 595",
+    "website": "https://momentumclimbing.bg/plovdiv",
+    "verified": "web"
+  },
+  {
+    "id": "lauta-rope-park",
+    "name": {
+      "bg": "Въжен парк Лаута",
+      "en": "Lauta Rope Park"
+    },
+    "category": "climbing",
+    "tags": [
+      "outdoor",
+      "active",
+      "summer",
+      "cheap"
+    ],
+    "description": {
+      "bg": "Въжени препятствия между дърветата в парк Лаута – бързо приключение за следобед.",
+      "en": "Tree-top rope course in Lauta park – a quick adventure for an afternoon."
+    },
+    "address": "парк Лаута, ж.к. Тракия",
+    "lat": 42.138149,
+    "lng": 24.77819,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Работи в топлия сезон",
+      "en": "Warm season only"
+    },
+    "seasonal": {
+      "from": "04-01",
+      "to": "10-31"
+    },
+    "price": 1,
+    "priceNote": {
+      "bg": "~3–4 € на преминаване",
+      "en": "~€3–4 per run"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "+359 89 560 0459",
+    "website": "https://www.facebook.com/ParkLautaPlovdiv",
+    "verified": "estimate"
+  },
+  {
+    "id": "karting-lauta",
+    "name": {
+      "bg": "Картинг Лаута",
+      "en": "Karting Lauta"
+    },
+    "category": "karting",
+    "tags": [
+      "outdoor",
+      "active",
+      "night",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Осветена картинг писта до парк Лаута – мини Гран при за компанията, дори вечер.",
+      "en": "Floodlit kart track next to Lauta park – a mini Grand Prix for the crew, even at night."
+    },
+    "address": "бул. Санкт Петербург 36А",
+    "lat": 42.1365,
+    "lng": 24.7693,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Регистрация онлайн; при лошо време се обадете предварително",
+      "en": "Register online; call ahead in bad weather"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "10 мин. ~20–23 €, двоен карт ~19 €",
+      "en": "10 min ~€20–23, double kart ~€19"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "+359 899 907 991",
+    "website": "https://kartinglauta.com",
+    "verified": "web"
+  },
+  {
+    "id": "xland-big-shot",
+    "name": {
+      "bg": "X Land – Big Shot пейнтбол и еърсофт",
+      "en": "X Land – Big Shot paintball & airsoft"
+    },
+    "category": "paintball",
+    "tags": [
+      "indoor",
+      "active",
+      "big-group",
+      "booking",
+      "rainy-day"
+    ],
+    "description": {
+      "bg": "Климатизирана зала за „мек“ пейнтбол (Big Shot) и еърсофт – идеално за рожден ден или тиймбилдинг на 10+ души.",
+      "en": "Air-conditioned indoor arena for soft-ball paintball (Big Shot) and airsoft – ideal for a birthday or a 10+ person team event."
+    },
+    "address": "Брезовско шосе 145",
+    "lat": 42.171741,
+    "lng": 24.752764,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Само с предварителна резервация; часовете са ориентировъчни",
+      "en": "By reservation only; hours are approximate"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "~18 € на човек/час, мин. 10 играчи",
+      "en": "~€18 per person/hour, min. 10 players"
+    },
+    "indoor": true,
+    "bookingRequired": true,
+    "phone": "+359 89 090 8088",
+    "website": "https://xland.bg/uslugi/big-shot-plovdiv/",
+    "verified": "estimate"
+  },
+  {
+    "id": "padel-bar-plovdiv",
+    "name": {
+      "bg": "Падел Бар Пловдив",
+      "en": "Padel Bar Plovdiv"
+    },
+    "category": "sports",
+    "tags": [
+      "indoor",
+      "active",
+      "night",
+      "booking",
+      "rainy-day"
+    ],
+    "description": {
+      "bg": "4 закрити падел корта до Гребната база – игра на двойки и бира след мача.",
+      "en": "4 indoor padel courts near the Rowing Canal – doubles and a beer after the match."
+    },
+    "address": "ул. Ясна поляна 4 (ТК Локомотив)",
+    "lat": 42.14818,
+    "lng": 24.72212,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Резервация през clickandplay.bg",
+      "en": "Book via clickandplay.bg"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "от 28 € на корт/час (≈7 € на човек)",
+      "en": "from €28 per court/hour (≈€7 per person)"
+    },
+    "indoor": true,
+    "bookingRequired": true,
+    "phone": "+359 879 900 900",
+    "website": "https://clickandplay.bg",
+    "verified": "web"
+  },
+  {
+    "id": "complex-sila",
+    "name": {
+      "bg": "Комплекс С.И.2Л.А.",
+      "en": "S.I.2L.A. Sports Complex"
+    },
+    "category": "sports",
+    "tags": [
+      "indoor",
+      "active",
+      "rainy-day",
+      "winter",
+      "booking"
+    ],
+    "description": {
+      "bg": "Спортен комплекс с тенис, фитнес, басейн и спа под тепето – тенис двубой и сауна след това.",
+      "en": "Sports complex with tennis, gym, pool and spa – a tennis match followed by the sauna."
+    },
+    "address": "ул. Тракия 50",
+    "lat": 42.137319,
+    "lng": 24.738725,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Тенис кортовете – с резервация по телефона",
+      "en": "Tennis courts by phone booking"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "Тенис ~25 €/час; басейн + спа ~14 €",
+      "en": "Tennis ~€25/hour; pool + spa ~€14"
+    },
+    "indoor": true,
+    "bookingRequired": true,
+    "phone": "+359 878 191 919",
+    "website": "https://www.complexsila.com/",
+    "verified": "web"
+  },
+  {
+    "id": "vsi-swimming",
+    "name": {
+      "bg": "Спортен комплекс ВСИ – басейн",
+      "en": "VSI Sports Complex pool"
+    },
+    "category": "swimming",
+    "tags": [
+      "indoor",
+      "active",
+      "rainy-day",
+      "winter"
+    ],
+    "description": {
+      "bg": "Закрит басейн в Тракия с обществено плуване всеки ден до 22:00 и сауна.",
+      "en": "Indoor pool in Trakia with public swimming every day until 22:00, plus sauna."
+    },
+    "address": "бул. Менделеев 12",
+    "lat": 42.134052,
+    "lng": 24.768207,
+    "hours": {
+      "mon": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "10 € за 90 мин., 14 € със сауна",
+      "en": "€10 per 90 min, €14 with sauna"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 877 014 663",
+    "website": "https://vsiswimming.com/",
+    "verified": "web"
+  },
+  {
+    "id": "mladost-pool",
+    "name": {
+      "bg": "Плувен комплекс „Младост“",
+      "en": "Mladost Swimming Complex"
+    },
+    "category": "swimming",
+    "tags": [
+      "indoor",
+      "active",
+      "rainy-day",
+      "winter",
+      "cheap"
+    ],
+    "description": {
+      "bg": "Общинският 50-метров басейн до Гребната база – евтино обществено плуване.",
+      "en": "The municipal 50 m pool by the Rowing Canal – cheap public swimming."
+    },
+    "address": "ул. Ясна поляна, Гребна база",
+    "lat": 42.146898,
+    "lng": 24.71955,
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "14:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "14:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "14:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "14:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "14:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "14:00"
+        ]
+      ],
+      "sun": []
+    },
+    "hoursNote": {
+      "bg": "Часовете за обществено плуване се менят – проверете преди посещение",
+      "en": "Public swim hours change – check before going"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~7,70 € посещение",
+      "en": "~€7.70 per visit"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "estimate"
+  },
+  {
+    "id": "neptun-pools",
+    "name": {
+      "bg": "Комплекс „Нептун“ – открити басейни",
+      "en": "Neptun open-air pools"
+    },
+    "category": "swimming",
+    "tags": [
+      "outdoor",
+      "summer",
+      "active",
+      "chill",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Летните открити басейни в Южен – шезлонг, чадър и цял ден на слънце с компанията.",
+      "en": "Summer open-air pools in Yuzhen – sunbed, umbrella and a whole day in the sun with your friends."
+    },
+    "address": "бул. Никола Вапцаров 1А",
+    "lat": 42.121708,
+    "lng": 24.754168,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Само през лятото; последен вход около 19:00",
+      "en": "Summer only; last entry around 19:00"
+    },
+    "seasonal": {
+      "from": "06-01",
+      "to": "08-31"
+    },
+    "price": 2,
+    "priceNote": {
+      "bg": "10–14 € (шезлонг и чадър включени)",
+      "en": "€10–14 (sunbed & umbrella included)"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "+359 89 982 0003",
+    "website": "",
+    "verified": "estimate"
+  },
+  {
+    "id": "rowing-canal",
+    "name": {
+      "bg": "Гребен канал",
+      "en": "Rowing Canal"
+    },
+    "category": "outdoor",
+    "tags": [
+      "outdoor",
+      "free",
+      "active",
+      "summer",
+      "big-group",
+      "chill"
+    ],
+    "description": {
+      "bg": "2-километровият канал е мястото за бягане, колело, ролери и пикник – залезите тук са страхотни.",
+      "en": "The 2 km canal is the spot for running, cycling, rollerblading and picnics – sunsets here are great."
+    },
+    "address": "Гребна база, р-н Западен",
+    "lat": 42.143685,
+    "lng": 24.706921,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "plovdiv-bike-rent",
+    "name": {
+      "bg": "Plovdiv Bike Rent – колела под наем",
+      "en": "Plovdiv Bike Rent"
+    },
+    "category": "outdoor",
+    "tags": [
+      "outdoor",
+      "active",
+      "cheap",
+      "summer"
+    ],
+    "description": {
+      "bg": "Колела и тротинетки под наем в Капана – за обиколка покрай Марица и до Гребния канал.",
+      "en": "Bikes and scooters for rent in Kapana – ride along the Maritsa river and out to the Rowing Canal."
+    },
+    "address": "бул. 6-ти септември 160",
+    "lat": 42.151159,
+    "lng": 24.749192,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "19:30"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Часовете са ориентировъчни – обадете се преди това",
+      "en": "Hours are approximate – call ahead"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~5 € за 2–4 часа",
+      "en": "~€5 for 2–4 hours"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "+359 988 504 648",
+    "website": "https://www.facebook.com/people/%D0%92%D0%B5%D0%BB%D0%BE%D1%81%D0%B8%D0%BF%D0%B5%D0%B4%D0%B8-%D0%BF%D0%BE%D0%B4-%D0%BD%D0%B0%D0%B5%D0%BC-%D0%B8-%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%D0%B8Bicycle-rental-and-repairs/100069764664821/",
+    "verified": "estimate"
+  },
+  {
+    "id": "childrens-railway",
+    "name": {
+      "bg": "Детска железница „Знаме на мира“",
+      "en": "Children's Railway on Youth Hill"
+    },
+    "category": "outdoor",
+    "tags": [
+      "outdoor",
+      "cheap",
+      "chill",
+      "date"
+    ],
+    "description": {
+      "bg": "Носталгично влакче около Младежкия хълм – 25 минути през гората, смешно и мило преживяване и за възрастни.",
+      "en": "Nostalgic mini train around Youth Hill – a 25-minute ride through the woods, a fun throwback for adults too."
+    },
+    "address": "Младежки хълм",
+    "lat": 42.136806,
+    "lng": 24.72845,
+    "hours": {
+      "mon": [],
+      "tue": [],
+      "wed": [
+        [
+          "10:30",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:30",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:30",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:30",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:30",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Тръгвания ок. 10:30, 11:30, 12:15, 14:30, 15:30, 16:30 (зимно разписание); лятото до 17:30",
+      "en": "Departures approx. 10:30, 11:30, 12:15, 14:30, 15:30, 16:30 (winter); until 17:30 in summer"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~1 € на возене",
+      "en": "~€1 per ride"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "estimate"
+  },
+  {
+    "id": "tsar-simeon-garden",
+    "name": {
+      "bg": "Цар Симеонова градина",
+      "en": "Tsar Simeon Garden"
+    },
+    "category": "park",
+    "tags": [
+      "outdoor",
+      "free",
+      "chill",
+      "date",
+      "night"
+    ],
+    "description": {
+      "bg": "Най-красивата градина в центъра – алеи, кафенета и пеещите фонтани, идеално за разходка вечер.",
+      "en": "The prettiest garden in the centre – paths, cafés and the singing fountains, perfect for an evening stroll."
+    },
+    "address": "бул. Цар Борис III Обединител / ул. Гладстон",
+    "lat": 42.141318,
+    "lng": 24.746825,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "singing-fountains",
+    "name": {
+      "bg": "Пеещите фонтани",
+      "en": "Singing Fountains"
+    },
+    "category": "park",
+    "tags": [
+      "outdoor",
+      "free",
+      "night",
+      "summer",
+      "date",
+      "chill",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Светлинно-музикално шоу на езерото в Цар Симеоновата градина – безплатно лятно преживяване за цялата компания.",
+      "en": "Light-and-music show on the lake in Tsar Simeon Garden – a free summer night out for the whole group."
+    },
+    "address": "Цар Симеонова градина",
+    "lat": 42.140481,
+    "lng": 24.745663,
+    "hours": {
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [
+        [
+          "21:30",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "21:30",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "21:30",
+          "22:00"
+        ]
+      ],
+      "sun": []
+    },
+    "hoursNote": {
+      "bg": "Шоу чет.–съб. от 21:30 (от есента от 20:30)",
+      "en": "Shows Thu–Sat at 21:30 (20:30 from autumn)"
+    },
+    "seasonal": {
+      "from": "05-15",
+      "to": "09-30"
+    },
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "web"
+  },
+  {
+    "id": "lauta-park",
+    "name": {
+      "bg": "Парк Лаута",
+      "en": "Lauta Park"
+    },
+    "category": "park",
+    "tags": [
+      "outdoor",
+      "free",
+      "active",
+      "chill",
+      "summer",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Голям горски парк в Тракия – пикник, разходка, въжен парк и картинг наблизо.",
+      "en": "Big wooded park in Trakia – picnics, walks, the rope park and karting next door."
+    },
+    "address": "ж.к. Тракия",
+    "lat": 42.1387,
+    "lng": 24.777878,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "otdih-i-kultura-park",
+    "name": {
+      "bg": "Парк „Отдих и култура“",
+      "en": "Otdih i Kultura Park"
+    },
+    "category": "park",
+    "tags": [
+      "outdoor",
+      "free",
+      "active",
+      "chill",
+      "summer"
+    ],
+    "description": {
+      "bg": "Зеленият парк покрай Гребния канал – сенчести алеи за колело, бягане и пикник.",
+      "en": "The green park along the Rowing Canal – shady paths for cycling, running and picnics."
+    },
+    "address": "Гребна база, р-н Западен",
+    "lat": 42.143798,
+    "lng": 24.70325,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "ribnitsa-park",
+    "name": {
+      "bg": "Парк Рибница",
+      "en": "Ribnitsa Park"
+    },
+    "category": "park",
+    "tags": [
+      "outdoor",
+      "free",
+      "chill"
+    ],
+    "description": {
+      "bg": "Обновен парк в Кършияка с езерце и алеи – спокойна разходка от другата страна на Марица.",
+      "en": "Renovated park in Karshiyaka with a pond and paths – a calm walk across the Maritsa river."
+    },
+    "address": "кв. Кършияка",
+    "lat": 42.163769,
+    "lng": 24.745131,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "nebet-tepe",
+    "name": {
+      "bg": "Небет тепе",
+      "en": "Nebet Tepe"
+    },
+    "category": "viewpoint",
+    "tags": [
+      "outdoor",
+      "free",
+      "night",
+      "date",
+      "chill",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Тепето с древната крепост над Стария град – най-добрата гледка към Пловдив и любимо място за залез.",
+      "en": "The hill with the ancient fortress above the Old Town – the best view over Plovdiv and a favourite sunset spot."
+    },
+    "address": "ул. Д-р Стоян Чомаков, Стария град",
+    "lat": 42.151235,
+    "lng": 24.752,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "sahat-tepe",
+    "name": {
+      "bg": "Сахат тепе (Часовниковата кула)",
+      "en": "Sahat Tepe (Clock Tower Hill)"
+    },
+    "category": "viewpoint",
+    "tags": [
+      "outdoor",
+      "free",
+      "night",
+      "date",
+      "chill"
+    ],
+    "description": {
+      "bg": "Кратко изкачване от Главната до часовниковата кула и панорама над центъра.",
+      "en": "A short climb from the main street to the clock tower and a panorama over the centre."
+    },
+    "address": "Данов хълм",
+    "lat": 42.14634,
+    "lng": 24.746305,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "bunardzhika-alyosha",
+    "name": {
+      "bg": "Бунарджика (Альоша)",
+      "en": "Bunardzhika Hill (Alyosha)"
+    },
+    "category": "viewpoint",
+    "tags": [
+      "outdoor",
+      "free",
+      "night",
+      "date",
+      "chill",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Хълмът с паметника Альоша – най-високата гледна точка в центъра, тиха вечерна разходка с панорама 360°.",
+      "en": "The hill with the Alyosha monument – the highest viewpoint near the centre, a quiet evening walk with a 360° panorama."
+    },
+    "address": "Бунарджика",
+    "lat": 42.143742,
+    "lng": 24.737756,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "dzhendem-tepe",
+    "name": {
+      "bg": "Джендем тепе (Младежки хълм)",
+      "en": "Dzhendem Tepe (Youth Hill)"
+    },
+    "category": "viewpoint",
+    "tags": [
+      "outdoor",
+      "free",
+      "active",
+      "chill",
+      "summer"
+    ],
+    "description": {
+      "bg": "Най-зеленото тепе – горски пътеки, стълби до върха и гледка към Родопите.",
+      "en": "The greenest of the hills – forest trails, steps to the top and views of the Rhodopes."
+    },
+    "address": "Младежки хълм",
+    "lat": 42.136929,
+    "lng": 24.731963,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "kapana",
+    "name": {
+      "bg": "Капана",
+      "en": "Kapana Creative District"
+    },
+    "category": "walk",
+    "tags": [
+      "outdoor",
+      "free",
+      "night",
+      "drinks",
+      "food",
+      "big-group",
+      "date"
+    ],
+    "description": {
+      "bg": "Креативният квартал с тесни улички, графити, крафт бира и барове – сърцето на нощния живот.",
+      "en": "The creative district of narrow streets, murals, craft beer and bars – the heart of Plovdiv's nightlife."
+    },
+    "address": "Капана, р-н Централен",
+    "lat": 42.149096,
+    "lng": 24.749143,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно (напитки ~3–8 €)",
+      "en": "Free (drinks ~€3–8)"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "old-town",
+    "name": {
+      "bg": "Старият град",
+      "en": "Old Town Plovdiv"
+    },
+    "category": "walk",
+    "tags": [
+      "outdoor",
+      "free",
+      "date",
+      "chill",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Калдъръмени улички, възрожденски къщи и галерии – задължителна разходка, особено по залез.",
+      "en": "Cobbled lanes, Revival-era houses and galleries – a must walk, especially around sunset."
+    },
+    "address": "ул. Съборна / ул. Д-р Стоян Чомаков",
+    "lat": 42.14995,
+    "lng": 24.75261,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно (къщите-музеи ~3–5 €)",
+      "en": "Free (house museums ~€3–5)"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "glavnata",
+    "name": {
+      "bg": "Главната улица",
+      "en": "Main pedestrian street (Glavnata)"
+    },
+    "category": "walk",
+    "tags": [
+      "outdoor",
+      "free",
+      "night",
+      "chill",
+      "big-group",
+      "drinks"
+    ],
+    "description": {
+      "bg": "Една от най-дългите пешеходни улици в Европа – от Централния площад до Римския стадион и Джумаята.",
+      "en": "One of Europe's longest pedestrian streets – from Central Square to the Roman Stadium and Dzhumaya Mosque."
+    },
+    "address": "ул. Княз Александър I",
+    "lat": 42.1456,
+    "lng": 24.7487,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "crafts-street",
+    "name": {
+      "bg": "Улица на занаятите",
+      "en": "Crafts Street"
+    },
+    "category": "walk",
+    "tags": [
+      "outdoor",
+      "free",
+      "chill",
+      "date"
+    ],
+    "description": {
+      "bg": "Работилници на майстори в Стария град – вижте как се правят керамика, накити и тъкани.",
+      "en": "Artisan workshops in the Old Town – watch pottery, jewellery and weaving being made."
+    },
+    "address": "Стария град",
+    "lat": 42.150334,
+    "lng": 24.754052,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно разглеждане",
+      "en": "Free to browse"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "https://www.facebook.com/CraftsStreetPlovdiv/",
+    "verified": "osm"
+  },
+  {
+    "id": "christmas-market",
+    "name": {
+      "bg": "Коледен базар „Коледа в Пловдив“",
+      "en": "Christmas Market 'Christmas in Plovdiv'"
+    },
+    "category": "walk",
+    "tags": [
+      "outdoor",
+      "free",
+      "night",
+      "winter",
+      "drinks",
+      "food",
+      "big-group",
+      "date"
+    ],
+    "description": {
+      "bg": "Коледното селце на Централния площад – въртележка, пързалка с шейни, концерти и греяно вино до ледената пързалка.",
+      "en": "The Christmas village on Central Square – carousel, sledge slide, concerts and mulled wine next to the ice rink."
+    },
+    "address": "пл. Централен",
+    "lat": 42.1431,
+    "lng": 24.7492,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "2026/27: 20.11 – 03.01, всеки ден",
+      "en": "2026/27: 20 Nov – 3 Jan, daily"
+    },
+    "seasonal": {
+      "from": "11-20",
+      "to": "01-03"
+    },
+    "price": 0,
+    "priceNote": {
+      "bg": "Вход свободен",
+      "en": "Free entry"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "web"
+  },
+  {
+    "id": "ancient-theatre",
+    "name": {
+      "bg": "Античен театър",
+      "en": "Ancient Theatre of Philippopolis"
+    },
+    "category": "museum",
+    "tags": [
+      "outdoor",
+      "cheap",
+      "date",
+      "summer",
+      "night"
+    ],
+    "description": {
+      "bg": "Римски театър от II век с гледка към Родопите – през лятото тук се играят опери и концерти под звездите.",
+      "en": "2nd-century Roman theatre with views of the Rhodopes – in summer it hosts opera and concerts under the stars."
+    },
+    "address": "ул. Цар Ивайло 4",
+    "lat": 42.146974,
+    "lng": 24.751082,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "13:00",
+          "17:30"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "13:00",
+          "17:30"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "13:00",
+          "17:30"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "13:00",
+          "17:30"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "13:00",
+          "17:30"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "13:00",
+          "17:30"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "13:00",
+          "17:30"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Зимно (ноем.–март) 09:00–17:30 с почивка 12:30–13:00; лятно (апр.–окт.) 09:30–18:00; вечер – само при събития",
+      "en": "Winter (Nov–Mar) 09:00–17:30 with a 12:30–13:00 break; summer (Apr–Oct) 09:30–18:00; evenings only for events"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~3,60 € (студенти ~1,50 €)",
+      "en": "~€3.60 (students ~€1.50)"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "+359 32 621 040",
+    "website": "https://oldplovdiv.bg/sights/3",
+    "verified": "web"
+  },
+  {
+    "id": "roman-stadium",
+    "name": {
+      "bg": "Римски стадион",
+      "en": "Roman Stadium of Philippopolis"
+    },
+    "category": "museum",
+    "tags": [
+      "outdoor",
+      "free",
+      "night",
+      "chill"
+    ],
+    "description": {
+      "bg": "Част от римския стадион е открита насред Главната – седнете на древните седалки; има и 3D прожекция.",
+      "en": "Part of the Roman stadium sits right on the main street – sit on the ancient seats; there's also a 3D projection."
+    },
+    "address": "пл. Джумаята",
+    "lat": 42.147712,
+    "lng": 24.748036,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Арената се вижда денонощно; прожекционната зала – 09:00–17:30 (зимно)",
+      "en": "Arena visible 24/7; projection hall 09:00–17:30 (winter)"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Арената – безплатно; прожекция ~3,70 €",
+      "en": "Arena free; 3D projection ~€3.70"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "+359 876 662 881",
+    "website": "https://oldplovdiv.bg/sights/8",
+    "verified": "web"
+  },
+  {
+    "id": "archaeological-museum",
+    "name": {
+      "bg": "Регионален археологически музей",
+      "en": "Regional Archaeological Museum"
+    },
+    "category": "museum",
+    "tags": [
+      "indoor",
+      "rainy-day",
+      "cheap",
+      "chill"
+    ],
+    "description": {
+      "bg": "Тракийско злато, римски мозайки и статуи – най-добрият музей в града за дъждовен ден.",
+      "en": "Thracian gold, Roman mosaics and statues – the city's best museum for a rainy day."
+    },
+    "address": "пл. Съединение 1",
+    "lat": 42.151694,
+    "lng": 24.745107,
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "09:30",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:30",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:30",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:30",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:30",
+          "17:00"
+        ]
+      ],
+      "sun": []
+    },
+    "hoursNote": {
+      "bg": "Последни билети в 16:30; неделя и понеделник – затворено",
+      "en": "Last tickets 16:30; closed Sun & Mon"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "5 € (студенти 1 €)",
+      "en": "€5 (students €1)"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 32 624 339",
+    "website": "https://ramplovdiv.com",
+    "verified": "web"
+  },
+  {
+    "id": "fantasy-non-museum",
+    "name": {
+      "bg": "Fantasy – немузеят на Пловдив",
+      "en": "Fantasy – The Non-Museum of Plovdiv"
+    },
+    "category": "museum",
+    "tags": [
+      "indoor",
+      "rainy-day",
+      "night",
+      "big-group",
+      "date"
+    ],
+    "description": {
+      "bg": "Интерактивни зали с илюзии и фентъзи светове – много снимки и смях, отворено до 22:00 всеки ден.",
+      "en": "Interactive rooms full of illusions and fantasy worlds – lots of photos and laughs, open until 22:00 daily."
+    },
+    "address": "ул. Патриарх Евтимий 1",
+    "lat": 42.144303,
+    "lng": 24.748522,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "12,50 € (студенти 9,50 €)",
+      "en": "€12.50 (students €9.50)"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "https://fantasy-thenonmuseum.com",
+    "verified": "web"
+  },
+  {
+    "id": "ethnographic-museum",
+    "name": {
+      "bg": "Регионален етнографски музей (Куюмджиева къща)",
+      "en": "Regional Ethnographic Museum (Kuyumdzhieva House)"
+    },
+    "category": "museum",
+    "tags": [
+      "indoor",
+      "rainy-day",
+      "cheap",
+      "chill"
+    ],
+    "description": {
+      "bg": "Най-красивата възрожденска къща в Стария град, с градина и колекции от носии и занаяти.",
+      "en": "The most beautiful Revival-era house in the Old Town, with a garden and collections of costumes and crafts."
+    },
+    "address": "ул. Д-р Стоян Чомаков 2",
+    "lat": 42.14999,
+    "lng": 24.753207,
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Зимно до 17:00, лятно до 18:00; понеделник – затворено",
+      "en": "Until 17:00 in winter, 18:00 in summer; closed Mondays"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~3–5 €",
+      "en": "~€3–5"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 32 625 654",
+    "website": "https://ethnograph.info/",
+    "verified": "osm"
+  },
+  {
+    "id": "episcopal-basilica",
+    "name": {
+      "bg": "Епископска базилика на Филипопол",
+      "en": "Episcopal Basilica of Philippopolis"
+    },
+    "category": "museum",
+    "tags": [
+      "indoor",
+      "rainy-day",
+      "cheap",
+      "date"
+    ],
+    "description": {
+      "bg": "Огромни раннохристиянски подови мозайки под защитна сграда – впечатляващо и бързо за разглеждане.",
+      "en": "Huge early-Christian floor mosaics under a protective building – impressive and quick to visit."
+    },
+    "address": "бул. Княгиня Мария Луиза (до катедралата „Св. Лудвиг“)",
+    "lat": 42.144064,
+    "lng": 24.752595,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~5 €",
+      "en": "~€5"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 876 662 900",
+    "website": "https://www.plovdivmosaics.org/",
+    "verified": "osm"
+  },
+  {
+    "id": "natural-history-museum",
+    "name": {
+      "bg": "Регионален природонаучен музей",
+      "en": "Regional Natural History Museum"
+    },
+    "category": "museum",
+    "tags": [
+      "indoor",
+      "rainy-day",
+      "cheap",
+      "chill"
+    ],
+    "description": {
+      "bg": "Аквариум, минерали и диорами – лежерно разглеждане близо до Капана.",
+      "en": "Aquarium, minerals and dioramas – a relaxed visit near Kapana."
+    },
+    "address": "ул. Христо Г. Данов 34",
+    "lat": 42.149107,
+    "lng": 24.742816,
+    "hours": {
+      "mon": [
+        [
+          "08:30",
+          "17:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:30",
+          "17:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:30",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:30",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:30",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~3–5 €",
+      "en": "~€3–5"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 32 633 096",
+    "website": "https://rnhm.org/",
+    "verified": "osm"
+  },
+  {
+    "id": "drama-theatre",
+    "name": {
+      "bg": "Драматичен театър Пловдив",
+      "en": "Plovdiv Drama Theatre"
+    },
+    "category": "culture",
+    "tags": [
+      "indoor",
+      "night",
+      "rainy-day",
+      "date",
+      "booking"
+    ],
+    "description": {
+      "bg": "Един от най-силните театри в страната – вечер на представление на Главната, после по питие наблизо.",
+      "en": "One of the country's best theatres – an evening show on the main street, then drinks nearby."
+    },
+    "address": "ул. Княз Александър I 38",
+    "lat": 42.144984,
+    "lng": 24.749176,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "18:00"
+        ]
+      ],
+      "sun": []
+    },
+    "hoursNote": {
+      "bg": "Часовете са на касата; представленията обикновено са вечер около 19:00",
+      "en": "Box-office hours; shows are usually in the evening around 19:00"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "~10–20 € билет",
+      "en": "~€10–20 per ticket"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 32 271 271",
+    "website": "https://dtp.bg/",
+    "verified": "web"
+  },
+  {
+    "id": "opera-plovdiv",
+    "name": {
+      "bg": "Държавна опера Пловдив (ДК „Борис Христов“)",
+      "en": "State Opera Plovdiv (House of Culture 'Boris Hristov')"
+    },
+    "category": "culture",
+    "tags": [
+      "indoor",
+      "night",
+      "rainy-day",
+      "date",
+      "booking"
+    ],
+    "description": {
+      "bg": "Опера, балет и симфонични концерти (филхармонията е част от операта) в Дома на културата; лятото – „Опера Опен“ в Античния театър.",
+      "en": "Opera, ballet and symphony concerts (the Philharmonic is now part of the Opera) at the House of Culture; in summer 'Opera Open' at the Ancient Theatre."
+    },
+    "address": "ул. Гладстон 15",
+    "lat": 42.141939,
+    "lng": 24.743253,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "19:00"
+        ]
+      ],
+      "sat": [],
+      "sun": []
+    },
+    "hoursNote": {
+      "bg": "Часовете са на касата; спектаклите обикновено са от 19:00",
+      "en": "Box-office hours; performances usually start at 19:00"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "~10–25 € билет",
+      "en": "~€10–25 per ticket"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 877 633 813",
+    "website": "https://operaplovdiv.bg",
+    "verified": "web"
+  },
+  {
+    "id": "comedy-club-plovdiv",
+    "name": {
+      "bg": "Комеди Клуб Пловдив",
+      "en": "Comedy Club Plovdiv"
+    },
+    "category": "culture",
+    "tags": [
+      "indoor",
+      "night",
+      "booking",
+      "drinks",
+      "kids-free",
+      "date"
+    ],
+    "description": {
+      "bg": "Стендъп шоута от четвъртък до неделя – смях гарантиран за цялата компания.",
+      "en": "Stand-up comedy shows Thursday to Sunday – guaranteed laughs for the whole crew."
+    },
+    "address": "ул. Гладстон 15 (ДК „Борис Христов“)",
+    "lat": 42.14213,
+    "lng": 24.743118,
+    "hours": {
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [
+        [
+          "19:00",
+          "22:30"
+        ]
+      ],
+      "fri": [
+        [
+          "19:00",
+          "22:30"
+        ]
+      ],
+      "sat": [
+        [
+          "19:00",
+          "22:30"
+        ]
+      ],
+      "sun": [
+        [
+          "19:00",
+          "22:30"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Шоута в 19:00 и 21:00",
+      "en": "Shows at 19:00 and 21:00"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "15–17 € билет",
+      "en": "€15–17 per ticket"
+    },
+    "indoor": true,
+    "bookingRequired": true,
+    "phone": "+359 897 234 077",
+    "website": "https://plovdiv.comedyclub.bg",
+    "verified": "web"
+  },
+  {
+    "id": "city-art-gallery",
+    "name": {
+      "bg": "Градска художествена галерия – Българско изкуство",
+      "en": "City Art Gallery – Bulgarian Art"
+    },
+    "category": "culture",
+    "tags": [
+      "indoor",
+      "rainy-day",
+      "cheap",
+      "chill",
+      "date"
+    ],
+    "description": {
+      "bg": "Постоянна експозиция на българска живопис в Стария град – спокойна пауза между разходките.",
+      "en": "Permanent collection of Bulgarian painting in the Old Town – a calm break between walks."
+    },
+    "address": "ул. Съборна 14А",
+    "lat": 42.148177,
+    "lng": 24.752174,
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "09:30",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:30",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:30",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:30",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Понеделник – затворено",
+      "en": "Closed Mondays"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~3 €",
+      "en": "~€3"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 32 622 434",
+    "website": "https://galleryplovdiv.com/bg/postoianni-ekspozitsii/balgarsko-izkustvo/za-muzeya",
+    "verified": "osm"
+  },
+  {
+    "id": "bushido-club",
+    "name": {
+      "bg": "Бушидо",
+      "en": "Bushido Club"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "kids-free",
+      "big-group",
+      "booking"
+    ],
+    "description": {
+      "bg": "Един от големите клубове в комплекса на бул. Санкт Петербург – купон до сутринта.",
+      "en": "One of the big clubs in the bul. Sankt Peterburg complex – partying until morning."
+    },
+    "address": "бул. Санкт Петербург 131",
+    "lat": 42.142078,
+    "lng": 24.780702,
+    "hours": {
+      "mon": [
+        [
+          "23:30",
+          "06:00"
+        ]
+      ],
+      "tue": [
+        [
+          "23:30",
+          "06:00"
+        ]
+      ],
+      "wed": [
+        [
+          "23:30",
+          "06:00"
+        ]
+      ],
+      "thu": [
+        [
+          "23:30",
+          "06:00"
+        ]
+      ],
+      "fri": [
+        [
+          "23:30",
+          "06:00"
+        ]
+      ],
+      "sat": [
+        [
+          "23:30",
+          "06:00"
+        ]
+      ],
+      "sun": [
+        [
+          "23:30",
+          "06:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Основните партита са в края на седмицата",
+      "en": "Main party nights are at the weekend"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "Вход ~10 €, маси с резервация",
+      "en": "Entry ~€10, tables by reservation"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 876 444 999",
+    "website": "https://bushidoclub.bg",
+    "verified": "osm"
+  },
+  {
+    "id": "cosmo-club",
+    "name": {
+      "bg": "Космо",
+      "en": "Cosmo Club"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "kids-free",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Нощен клуб за петък и събота вечер в същия комплекс като Бушидо.",
+      "en": "Friday and Saturday night club in the same complex as Bushido."
+    },
+    "address": "бул. Санкт Петербург 131",
+    "lat": 42.142602,
+    "lng": 24.780174,
+    "hours": {
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [
+        [
+          "23:30",
+          "06:00"
+        ]
+      ],
+      "sat": [
+        [
+          "23:30",
+          "06:00"
+        ]
+      ],
+      "sun": []
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "Вход ~10 €",
+      "en": "Entry ~€10"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "https://www.facebook.com/CosmoClubPlovdiv",
+    "verified": "osm"
+  },
+  {
+    "id": "allure-caribe",
+    "name": {
+      "bg": "Allure Caribe",
+      "en": "Allure Caribe"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "kids-free",
+      "big-group",
+      "booking"
+    ],
+    "description": {
+      "bg": "Латино и карибски ритми в петък и събота – резервирайте маса за компанията.",
+      "en": "Latin and Caribbean beats on Fridays and Saturdays – reserve a table for the crew."
+    },
+    "address": "бул. Санкт Петербург 131",
+    "lat": 42.141713,
+    "lng": 24.780123,
+    "hours": {
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [],
+      "fri": [
+        [
+          "22:30",
+          "05:00"
+        ]
+      ],
+      "sat": [
+        [
+          "22:30",
+          "05:00"
+        ]
+      ],
+      "sun": []
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "Напитки ~6–10 €; маси с резервация",
+      "en": "Drinks ~€6–10; tables by reservation"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 89 555 7504",
+    "website": "https://allurecaribe.com",
+    "verified": "web"
+  },
+  {
+    "id": "petnoto-na-rorschach",
+    "name": {
+      "bg": "Петното на Роршах",
+      "en": "Petnoto na Rorschach"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "cheap",
+      "kids-free",
+      "chill"
+    ],
+    "description": {
+      "bg": "Култов арт бар с джаз в понеделник, рок в четвъртък и живи банди през уикенда.",
+      "en": "Cult art bar with jazz on Mondays, rock on Thursdays and live bands at the weekend."
+    },
+    "address": "ул. Йоаким Груев 36",
+    "lat": 42.150998,
+    "lng": 24.747754,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "04:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "04:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "02:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Часовете варират според програмата",
+      "en": "Hours vary with the event programme"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Напитки ~3–6 €; вход за концерти",
+      "en": "Drinks ~€3–6; entry fee for gigs"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 889 814 255",
+    "website": "https://www.facebook.com/clubpetnoto",
+    "verified": "estimate"
+  },
+  {
+    "id": "jazz-insights",
+    "name": {
+      "bg": "Jazz Insights – джаз клуб „В Джаза“",
+      "en": "Jazz Insights Club"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "night",
+      "date",
+      "drinks",
+      "booking",
+      "kids-free",
+      "chill"
+    ],
+    "description": {
+      "bg": "Камерен джаз клуб с концерти на живо от четвъртък до събота – за по-изискана вечер.",
+      "en": "Intimate jazz club with live concerts Thursday to Saturday – for a classier night out."
+    },
+    "address": "ул. Бетовен 4",
+    "lat": 42.150026,
+    "lng": 24.744059,
+    "hours": {
+      "mon": [],
+      "tue": [],
+      "wed": [],
+      "thu": [
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "fri": [
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "sat": [
+        [
+          "19:00",
+          "23:30"
+        ]
+      ],
+      "sun": []
+    },
+    "hoursNote": {
+      "bg": "Само в дни с концерт – вижте програмата",
+      "en": "Concert nights only – check the programme"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "Билет ~20 €",
+      "en": "Tickets ~€20"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 887 546 856",
+    "website": "https://jazzinsightsplovdiv.com/",
+    "verified": "web"
+  },
+  {
+    "id": "bar-fabric",
+    "name": {
+      "bg": "Бар Fabric",
+      "en": "Bar Fabric"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "big-group",
+      "kids-free"
+    ],
+    "description": {
+      "bg": "Шумен бар в центъра с куиз вечери, караоке и живи изпълнения – добър старт на вечерта за голяма група.",
+      "en": "Lively central bar with quiz nights, karaoke and live gigs – a good kick-off for a big group."
+    },
+    "address": "ул. Отец Паисий 31",
+    "lat": 42.145358,
+    "lng": 24.750373,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "03:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "03:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "03:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "03:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "03:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "03:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "03:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Напитки ~3–7 €",
+      "en": "Drinks ~€3–7"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 898 715 213",
+    "website": "https://barfabric.com",
+    "verified": "web"
+  },
+  {
+    "id": "bar-the-post",
+    "name": {
+      "bg": "Бар Пощата",
+      "en": "The Post Bar"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "date",
+      "chill"
+    ],
+    "description": {
+      "bg": "Коктейл бар до Централния площад – хубави коктейли и удобна точка за среща.",
+      "en": "Cocktail bar by Central Square – good cocktails and an easy meeting point."
+    },
+    "address": "ул. Гладстон 8",
+    "lat": 42.143119,
+    "lng": 24.748943,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "03:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "03:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Коктейли ~7–10 €",
+      "en": "Cocktails ~€7–10"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 88 820 9286",
+    "website": "https://barthepost.bg/en",
+    "verified": "osm"
+  },
+  {
+    "id": "hopium-taproom",
+    "name": {
+      "bg": "Hopium Taproom",
+      "en": "Hopium Taproom (Pelta Brewing)"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "chill",
+      "kids-free"
+    ],
+    "description": {
+      "bg": "Тапрумът на пивоварна Pelta в Капана – десетки крафт бири на кран.",
+      "en": "Pelta Brewing's taproom in Kapana – dozens of craft beers on tap."
+    },
+    "address": "ул. Загреб 7",
+    "lat": 42.149138,
+    "lng": 24.749117,
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "14:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "14:00",
+          "02:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Понеделник – затворено",
+      "en": "Closed Mondays"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Бира ~4–6 €",
+      "en": "Beer ~€4–6"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 88 515 4409",
+    "website": "https://hopium.peltabrewing.com/",
+    "verified": "osm"
+  },
+  {
+    "id": "lohi-craft-space",
+    "name": {
+      "bg": "Lo/Hi Craft Space",
+      "en": "Lo/Hi Craft Space"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "chill",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Просторен крафт бар със събития – добро място за голяма компания.",
+      "en": "Spacious craft-beer bar with events – a good place for a big group."
+    },
+    "address": "ул. Райко Даскалов 55",
+    "lat": 42.151528,
+    "lng": 24.746242,
+    "hours": {
+      "mon": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "16:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "14:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "14:00",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Бира ~4–6 €",
+      "en": "Beer ~€4–6"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 88 348 8556",
+    "website": "https://www.lohicraftspace.com/",
+    "verified": "osm"
+  },
+  {
+    "id": "anyway-cocktail-bar",
+    "name": {
+      "bg": "Anyway Cocktail Bar",
+      "en": "Anyway Cocktail Bar"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "date",
+      "kids-free"
+    ],
+    "description": {
+      "bg": "Коктейл бар в Капана, отворен само вечер – за питие след вечеря.",
+      "en": "Evening-only cocktail bar in Kapana – for a drink after dinner."
+    },
+    "address": "ул. Христо Дюкмеджиев 32",
+    "lat": 42.149357,
+    "lng": 24.74984,
+    "hours": {
+      "mon": [
+        [
+          "18:00",
+          "01:00"
+        ]
+      ],
+      "tue": [
+        [
+          "18:00",
+          "01:00"
+        ]
+      ],
+      "wed": [
+        [
+          "18:00",
+          "01:00"
+        ]
+      ],
+      "thu": [
+        [
+          "18:00",
+          "01:00"
+        ]
+      ],
+      "fri": [
+        [
+          "18:00",
+          "02:30"
+        ]
+      ],
+      "sat": [
+        [
+          "18:00",
+          "02:30"
+        ]
+      ],
+      "sun": [
+        [
+          "18:00",
+          "01:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Коктейли ~7–10 €",
+      "en": "Cocktails ~€7–10"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "https://www.facebook.com/anywaysocialbar/",
+    "verified": "osm"
+  },
+  {
+    "id": "morrigan-irish-bar",
+    "name": {
+      "bg": "Morrigan Irish Bar",
+      "en": "Morrigan Irish Bar"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "big-group",
+      "kids-free"
+    ],
+    "description": {
+      "bg": "Ирландски пъб с Гинес, спорт на екран и приятелска атмосфера.",
+      "en": "Irish pub with Guinness, sports on screen and a friendly crowd."
+    },
+    "address": "Капана",
+    "lat": 42.150518,
+    "lng": 24.745902,
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "18:00",
+          "23:30"
+        ]
+      ],
+      "wed": [
+        [
+          "16:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "16:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "16:00",
+          "01:30"
+        ]
+      ],
+      "sat": [
+        [
+          "16:00",
+          "01:30"
+        ]
+      ],
+      "sun": [
+        [
+          "18:30",
+          "23:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Понеделник – затворено",
+      "en": "Closed Mondays"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Бира ~4–7 €",
+      "en": "Beer ~€4–7"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "kotka-i-mishka",
+    "name": {
+      "bg": "Котка и Мишка",
+      "en": "Cat & Mouse (Kotka i Mishka)"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "outdoor",
+      "night",
+      "drinks",
+      "big-group",
+      "chill"
+    ],
+    "description": {
+      "bg": "Емблематичният крафт бар в Капана с маси на улицата – мястото, откъдето започва всяка вечер.",
+      "en": "Kapana's iconic craft-beer bar with street tables – where every night out begins."
+    },
+    "address": "Капана",
+    "lat": 42.149235,
+    "lng": 24.749071,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Бира ~4–6 €",
+      "en": "Beer ~€4–6"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "https://catandmouse.bg/about",
+    "verified": "osm"
+  },
+  {
+    "id": "under-city",
+    "name": {
+      "bg": "Under City",
+      "en": "Under City"
+    },
+    "category": "nightlife",
+    "tags": [
+      "indoor",
+      "night",
+      "drinks",
+      "kids-free",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Бар-клуб в Капана, отворен до 3 сутринта – за когато не ви се прибира.",
+      "en": "Kapana bar-club open until 3 am – for when you don't want to go home."
+    },
+    "address": "Капана",
+    "lat": 42.151068,
+    "lng": 24.746316,
+    "hours": {
+      "mon": [
+        [
+          "19:00",
+          "03:00"
+        ]
+      ],
+      "tue": [
+        [
+          "19:00",
+          "03:00"
+        ]
+      ],
+      "wed": [
+        [
+          "19:00",
+          "03:00"
+        ]
+      ],
+      "thu": [
+        [
+          "19:00",
+          "03:00"
+        ]
+      ],
+      "fri": [
+        [
+          "19:00",
+          "03:00"
+        ]
+      ],
+      "sat": [
+        [
+          "19:00",
+          "03:00"
+        ]
+      ],
+      "sun": [
+        [
+          "19:00",
+          "03:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Напитки ~4–8 €",
+      "en": "Drinks ~€4–8"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "hemingway",
+    "name": {
+      "bg": "Ресторант Хемингуей",
+      "en": "Hemingway Restaurant"
+    },
+    "category": "food",
+    "tags": [
+      "indoor",
+      "outdoor",
+      "night",
+      "food",
+      "date",
+      "drinks"
+    ],
+    "description": {
+      "bg": "Ресторант с изглед към Античния форум – стилна вечеря преди разходка по Главната.",
+      "en": "Restaurant overlooking the Ancient Forum – a stylish dinner before a stroll down the main street."
+    },
+    "address": "ул. ген. Гурко 10",
+    "lat": 42.143795,
+    "lng": 24.750022,
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 3,
+    "priceNote": {
+      "bg": "~25–35 € на човек",
+      "en": "~€25–35 per person"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 32 267 350",
+    "website": "https://hemingway.bg/",
+    "verified": "osm"
+  },
+  {
+    "id": "smokini",
+    "name": {
+      "bg": "Смокини",
+      "en": "Smokini"
+    },
+    "category": "food",
+    "tags": [
+      "indoor",
+      "outdoor",
+      "night",
+      "food",
+      "date",
+      "drinks"
+    ],
+    "description": {
+      "bg": "Модерна българска кухня в центъра – от любимите ресторанти в града.",
+      "en": "Modern Bulgarian cuisine in the centre – one of the city's favourite restaurants."
+    },
+    "address": "ул. Отец Паисий 12",
+    "lat": 42.146939,
+    "lng": 24.748811,
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "23:30"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:30"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:30"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:30"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "23:30"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Понеделник – затворено; препоръчва се резервация",
+      "en": "Closed Mondays; booking recommended"
+    },
+    "seasonal": null,
+    "price": 3,
+    "priceNote": {
+      "bg": "~25–35 € на човек",
+      "en": "~€25–35 per person"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 99 900 0996",
+    "website": "https://smokini.bg",
+    "verified": "osm"
+  },
+  {
+    "id": "rahat-tepe",
+    "name": {
+      "bg": "Рахат тепе",
+      "en": "Rahat Tepe"
+    },
+    "category": "food",
+    "tags": [
+      "outdoor",
+      "food",
+      "date",
+      "night",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Механа на върха на Небет тепе – традиционна храна с най-хубавата гледка в града.",
+      "en": "Tavern at the top of Nebet Tepe – traditional food with the best view in town."
+    },
+    "address": "ул. Д-р Стоян Чомаков 20",
+    "lat": 42.150913,
+    "lng": 24.753021,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "thu": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "fri": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "~15–20 € на човек",
+      "en": "~€15–20 per person"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "+359 87 845 0259",
+    "website": "https://www.rahattepe.com/",
+    "verified": "osm"
+  },
+  {
+    "id": "pivovarnitsa-friks",
+    "name": {
+      "bg": "Пивоварница FRIK&S",
+      "en": "Brewhouse FRIK&S"
+    },
+    "category": "food",
+    "tags": [
+      "indoor",
+      "night",
+      "food",
+      "drinks",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Ресторант-пивоварна в Каменица парк – собствена бира и голяма зала за компании, отворено до 2:00.",
+      "en": "Brewpub in Kamenitza Park – house-brewed beer and a big hall for groups, open until 2 am."
+    },
+    "address": "бул. Източен 69",
+    "lat": 42.143708,
+    "lng": 24.762719,
+    "hours": {
+      "mon": [
+        [
+          "11:30",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:30",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:30",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:30",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:30",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:30",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:30",
+          "02:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "~15–20 € на човек",
+      "en": "~€15–20 per person"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 87 940 5873",
+    "website": "https://pivovarnitza.com/",
+    "verified": "osm"
+  },
+  {
+    "id": "jagerhof",
+    "name": {
+      "bg": "Бирария Jägerhof",
+      "en": "Jägerhof Alehouse"
+    },
+    "category": "food",
+    "tags": [
+      "indoor",
+      "outdoor",
+      "night",
+      "food",
+      "drinks",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Баварска бирария с немска бира на литър и дълги маси – идеално за 10+ души.",
+      "en": "Bavarian beer hall with litre steins of German beer and long tables – ideal for 10+ people."
+    },
+    "address": "ул. Съединение 4",
+    "lat": 42.141693,
+    "lng": 24.789598,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "01:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "~15–20 € на човек",
+      "en": "~€15–20 per person"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 88 520 6666",
+    "website": "https://www.jagerhof.bg/",
+    "verified": "osm"
+  },
+  {
+    "id": "megdana",
+    "name": {
+      "bg": "Мегдана",
+      "en": "Megdana"
+    },
+    "category": "food",
+    "tags": [
+      "indoor",
+      "night",
+      "food",
+      "drinks",
+      "big-group",
+      "booking"
+    ],
+    "description": {
+      "bg": "Механа с българска кухня и музика на живо – хора, танци и шумна вечер за голяма компания.",
+      "en": "Bulgarian tavern with live folk music – horo dancing and a loud night out for a big group."
+    },
+    "address": "",
+    "lat": 42.135972,
+    "lng": 24.744822,
+    "hours": {
+      "mon": [
+        [
+          "18:00",
+          "00:30"
+        ]
+      ],
+      "tue": [
+        [
+          "18:00",
+          "00:30"
+        ]
+      ],
+      "wed": [
+        [
+          "18:00",
+          "00:30"
+        ]
+      ],
+      "thu": [
+        [
+          "18:00",
+          "00:30"
+        ]
+      ],
+      "fri": [
+        [
+          "18:00",
+          "00:30"
+        ]
+      ],
+      "sat": [
+        [
+          "18:00",
+          "00:30"
+        ]
+      ],
+      "sun": []
+    },
+    "hoursNote": {
+      "bg": "Неделя – затворено; за групи – резервация",
+      "en": "Closed Sundays; book for groups"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "~15–25 € на човек",
+      "en": "~€15–25 per person"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "https://megdanabg.com/",
+    "verified": "osm"
+  },
+  {
+    "id": "grand-hookah-kapana",
+    "name": {
+      "bg": "Grand Hookah Kapana",
+      "en": "Grand Hookah Kapana"
+    },
+    "category": "food",
+    "tags": [
+      "indoor",
+      "night",
+      "chill",
+      "kids-free",
+      "drinks"
+    ],
+    "description": {
+      "bg": "Наргиле бар в Капана – спокойна вечер на наргиле и чай с приятели.",
+      "en": "Hookah lounge in Kapana – a laid-back evening of shisha and tea with friends."
+    },
+    "address": "ул. Железарска 11",
+    "lat": 42.148436,
+    "lng": 24.748565,
+    "hours": {
+      "mon": [
+        [
+          "16:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "16:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "16:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "16:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "16:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "14:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "14:00",
+          "02:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "Наргиле ~12–20 €",
+      "en": "Hookah ~€12–20"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "estimate"
+  },
+  {
+    "id": "shisha-vibes",
+    "name": {
+      "bg": "Shisha Vibes",
+      "en": "Shisha Vibes"
+    },
+    "category": "food",
+    "tags": [
+      "indoor",
+      "night",
+      "chill",
+      "kids-free",
+      "drinks"
+    ],
+    "description": {
+      "bg": "Модерен наргиле лаунж в Каменица – удобни дивани и голямо меню.",
+      "en": "Modern hookah lounge in Kamenitsa – comfy sofas and a big shisha menu."
+    },
+    "address": "ул. Марин Дринов 52",
+    "lat": 42.143233,
+    "lng": 24.764648,
+    "hours": {
+      "mon": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "tue": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "wed": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "thu": [],
+      "fri": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "sat": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ],
+      "sun": [
+        [
+          "09:00",
+          "24:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Според някои източници е затворено в четвъртък – проверете",
+      "en": "Some sources say closed on Thursdays – check"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "~10–25 € на човек",
+      "en": "~€10–25 per person"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 87 810 1363",
+    "website": "https://shishavibes.bg",
+    "verified": "estimate"
+  },
+  {
+    "id": "mall-plovdiv",
+    "name": {
+      "bg": "Мол Пловдив",
+      "en": "Mall Plovdiv"
+    },
+    "category": "mall",
+    "tags": [
+      "indoor",
+      "rainy-day",
+      "food",
+      "big-group",
+      "chill"
+    ],
+    "description": {
+      "bg": "Голям мол в Западен с Cinema City (4DX), храна и магазини – план за дъждовен ден.",
+      "en": "Big mall in the west with Cinema City (4DX), food court and shops – a rainy-day plan."
+    },
+    "address": "ул. Перущица 8",
+    "lat": 42.141518,
+    "lng": 24.719551,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Киното работи и след затварянето на магазините",
+      "en": "The cinema stays open after shops close"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Вход свободен",
+      "en": "Free entry"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "https://www.mallplovdiv.bg/",
+    "verified": "osm"
+  },
+  {
+    "id": "markovo-tepe-mall",
+    "name": {
+      "bg": "Мол Марково тепе",
+      "en": "Markovo Tepe Mall"
+    },
+    "category": "mall",
+    "tags": [
+      "indoor",
+      "rainy-day",
+      "food",
+      "big-group",
+      "chill"
+    ],
+    "description": {
+      "bg": "Централният мол на тепето – кино Cineland с IMAX и тераса с гледка към града.",
+      "en": "The central mall built on the hill – Cineland cinema with IMAX and a terrace overlooking the city."
+    },
+    "address": "бул. Руски 54",
+    "lat": 42.141202,
+    "lng": 24.740888,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Киното работи и след затварянето на магазините",
+      "en": "The cinema stays open after shops close"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Вход свободен",
+      "en": "Free entry"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 32 586 957",
+    "website": "https://markovotepemall.bg/",
+    "verified": "osm"
+  },
+  {
+    "id": "plovdiv-plaza",
+    "name": {
+      "bg": "Пловдив Плаза",
+      "en": "Plovdiv Plaza"
+    },
+    "category": "mall",
+    "tags": [
+      "indoor",
+      "rainy-day",
+      "food",
+      "chill"
+    ],
+    "description": {
+      "bg": "Мол в Каменица с магазини, ресторанти и забавления – удобен за среща в източната част.",
+      "en": "Mall in Kamenitsa with shops, restaurants and attractions – handy for meeting up in the east."
+    },
+    "address": "ул. Д-р Георги Странски 3",
+    "lat": 42.145099,
+    "lng": 24.781405,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "Вход свободен",
+      "en": "Free entry"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 32 396 601",
+    "website": "https://plovdivplaza.bg",
+    "verified": "osm"
+  },
+  {
+    "id": "bachkovo-monastery",
+    "name": {
+      "bg": "Бачковски манастир",
+      "en": "Bachkovo Monastery"
+    },
+    "category": "daytrip",
+    "tags": [
+      "outdoor",
+      "cheap",
+      "car-needed",
+      "chill",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Вторият по големина манастир в България, на 35 мин. от Пловдив – стенописи, пазарче и механи наблизо.",
+      "en": "Bulgaria's second-largest monastery, 35 min from Plovdiv – frescoes, a little market and taverns nearby."
+    },
+    "address": "с. Бачково, община Асеновград",
+    "lat": 41.941964,
+    "lng": 24.84981,
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Зимно до 19:00, лятно до 20:00",
+      "en": "Until 19:00 in winter, 20:00 in summer"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Вход свободен; трапезария/музей ~2–5 €",
+      "en": "Free entry; refectory/museum ~€2–5"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "+359 332 72 77",
+    "website": "https://www.bachkovskimanastir.com/",
+    "verified": "web"
+  },
+  {
+    "id": "bachkovo-waterfall",
+    "name": {
+      "bg": "Бачковски водопад",
+      "en": "Bachkovo Waterfall"
+    },
+    "category": "daytrip",
+    "tags": [
+      "outdoor",
+      "free",
+      "active",
+      "car-needed",
+      "summer"
+    ],
+    "description": {
+      "bg": "Кратка пътека (~10 мин.) от паркинга на манастира до водопада – комбинирайте с манастира.",
+      "en": "Short trail (~10 min) from the monastery car park to the waterfall – combine it with the monastery."
+    },
+    "address": "с. Бачково",
+    "lat": 41.940422,
+    "lng": 24.85902,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Свободен достъп; най-пълноводен през пролетта, лятото често пресъхва",
+      "en": "Always accessible; best in spring, often dry in summer"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "asen-fortress",
+    "name": {
+      "bg": "Асенова крепост",
+      "en": "Asen's Fortress"
+    },
+    "category": "daytrip",
+    "tags": [
+      "outdoor",
+      "cheap",
+      "car-needed",
+      "active",
+      "date"
+    ],
+    "description": {
+      "bg": "Средновековна крепост на скала над Асеновград – страхотни снимки и гледка към Родопите.",
+      "en": "Medieval fortress on a cliff above Asenovgrad – great photos and Rhodope views."
+    },
+    "address": "край гр. Асеновград",
+    "lat": 41.986684,
+    "lng": 24.873476,
+    "hours": {
+      "mon": [],
+      "tue": [],
+      "wed": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Зимно ср.–нед. 10:00–17:00; през лятото по-дълго – проверете",
+      "en": "Winter Wed–Sun 10:00–17:00; longer in summer – check"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~4 € (студенти ~2,50 €)",
+      "en": "~€4 (students ~€2.50)"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "https://www.asenovakrepost.eu",
+    "verified": "web"
+  },
+  {
+    "id": "starosel-thracian-temple",
+    "name": {
+      "bg": "Тракийски храм Старосел",
+      "en": "Starosel Thracian Temple"
+    },
+    "category": "daytrip",
+    "tags": [
+      "outdoor",
+      "cheap",
+      "car-needed",
+      "chill"
+    ],
+    "description": {
+      "bg": "Най-големият тракийски храм в България – съчетайте с дегустация във винарна Старосел.",
+      "en": "Bulgaria's largest Thracian temple – combine it with a wine tasting at Starosel winery."
+    },
+    "address": "край с. Старосел, община Хисаря",
+    "lat": 42.512126,
+    "lng": 24.547033,
+    "hours": {
+      "mon": [
+        [
+          "08:30",
+          "16:30"
+        ]
+      ],
+      "tue": [
+        [
+          "08:30",
+          "16:30"
+        ]
+      ],
+      "wed": [
+        [
+          "08:30",
+          "16:30"
+        ]
+      ],
+      "thu": [
+        [
+          "08:30",
+          "16:30"
+        ]
+      ],
+      "fri": [
+        [
+          "08:30",
+          "16:30"
+        ]
+      ],
+      "sat": [
+        [
+          "08:30",
+          "16:30"
+        ]
+      ],
+      "sun": [
+        [
+          "08:30",
+          "16:30"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "~2–4 €",
+      "en": "~€2–4"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "+359 884 900 623",
+    "website": "",
+    "verified": "web"
+  },
+  {
+    "id": "starosel-winery",
+    "name": {
+      "bg": "Винарски комплекс Старосел",
+      "en": "Starosel Winery"
+    },
+    "category": "daytrip",
+    "tags": [
+      "indoor",
+      "drinks",
+      "booking",
+      "car-needed",
+      "date",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Винарна до тракийските храмове с дегустации, обиколка „Храмът на виното“ и минерални басейни.",
+      "en": "Winery by the Thracian temples with tastings, a 'Temple of Wine' tour and mineral pools."
+    },
+    "address": "с. Старосел",
+    "lat": 42.49681,
+    "lng": 24.558589,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Дегустации по предварителна заявка",
+      "en": "Tastings by prior request"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "Дегустация: 3 вина 15 €, 7 вина 25 €",
+      "en": "Tasting: 3 wines €15, 7 wines €25"
+    },
+    "indoor": true,
+    "bookingRequired": true,
+    "phone": "+359 897 870 908",
+    "website": "https://starosel.com",
+    "verified": "estimate"
+  },
+  {
+    "id": "hisarya-momina-banya",
+    "name": {
+      "bg": "Хисаря – минерална баня „Момина баня“",
+      "en": "Hisarya – Momina Banya mineral bath"
+    },
+    "category": "daytrip",
+    "tags": [
+      "indoor",
+      "cheap",
+      "winter",
+      "chill",
+      "car-needed",
+      "rainy-day"
+    ],
+    "description": {
+      "bg": "Обновена общинска минерална баня в Хисаря – топла минерална вода и спа на 50 мин. от Пловдив.",
+      "en": "Renovated municipal mineral bath in Hisarya – hot spring water and spa 50 min from Plovdiv."
+    },
+    "address": "парк Момина баня, гр. Хисаря",
+    "lat": 42.503601,
+    "lng": 24.712263,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Дек.–фев. 08:00–19:00, иначе до 20:00; 24.12 и 01.01 – затворено; от 19.12 жени в нечетни, мъже в четни дати",
+      "en": "Dec–Feb 08:00–19:00, otherwise until 20:00; closed 24 Dec & 1 Jan; from 19 Dec women on odd dates, men on even dates"
+    },
+    "seasonal": null,
+    "price": 1,
+    "priceNote": {
+      "bg": "5 € за 90 мин.; със спа 17,50 €",
+      "en": "€5 for 90 min; with spa €17.50"
+    },
+    "indoor": true,
+    "bookingRequired": false,
+    "phone": "+359 88 873 0053",
+    "website": "https://hisarya.bg/kultura-i-turizam/bani/obshtinska-mineralna-banya-momina-banya/",
+    "verified": "web"
+  },
+  {
+    "id": "pamporovo",
+    "name": {
+      "bg": "Пампорово",
+      "en": "Pamporovo Ski Resort"
+    },
+    "category": "daytrip",
+    "tags": [
+      "outdoor",
+      "winter",
+      "active",
+      "car-needed",
+      "big-group"
+    ],
+    "description": {
+      "bg": "Най-близкият ски курорт (~1 ч. 30 мин.) – еднодневно каране с приятели.",
+      "en": "The closest ski resort (~1 h 30 min) – a day of skiing with friends."
+    },
+    "address": "к.к. Пампорово",
+    "lat": 41.651761,
+    "lng": 24.694867,
+    "hours": {
+      "mon": [
+        [
+          "08:45",
+          "16:30"
+        ]
+      ],
+      "tue": [
+        [
+          "08:45",
+          "16:30"
+        ]
+      ],
+      "wed": [
+        [
+          "08:45",
+          "16:30"
+        ]
+      ],
+      "thu": [
+        [
+          "08:45",
+          "16:30"
+        ]
+      ],
+      "fri": [
+        [
+          "08:45",
+          "16:30"
+        ]
+      ],
+      "sat": [
+        [
+          "08:45",
+          "16:30"
+        ]
+      ],
+      "sun": [
+        [
+          "08:45",
+          "16:30"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Часовете са на лифтовете; сезон 2026/27 – от 11.12",
+      "en": "Lift hours; 2026/27 season from 11 Dec"
+    },
+    "seasonal": {
+      "from": "12-11",
+      "to": "04-11"
+    },
+    "price": 3,
+    "priceNote": {
+      "bg": "Лифт карта ~57 € на ден",
+      "en": "Lift pass ~€57 per day"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "+359 88 288 6440",
+    "website": "https://pamporovo.me/",
+    "verified": "web"
+  },
+  {
+    "id": "belintash",
+    "name": {
+      "bg": "Белинташ",
+      "en": "Belintash Sanctuary"
+    },
+    "category": "daytrip",
+    "tags": [
+      "outdoor",
+      "free",
+      "active",
+      "car-needed",
+      "summer",
+      "date"
+    ],
+    "description": {
+      "bg": "Мистично тракийско скално светилище в Родопите с невероятна гледка – кратък преход от паркинга.",
+      "en": "Mystical Thracian rock sanctuary in the Rhodopes with stunning views – a short hike from the car park."
+    },
+    "address": "край с. Мостово, община Асеновград",
+    "lat": 41.850211,
+    "lng": 24.970871,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Свободен достъп; ~20 мин. пеша от паркинга",
+      "en": "Always accessible; ~20 min walk from the car park"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "red-wall-reserve",
+    "name": {
+      "bg": "Резерват „Червената стена“",
+      "en": "Red Wall Reserve"
+    },
+    "category": "daytrip",
+    "tags": [
+      "outdoor",
+      "free",
+      "active",
+      "car-needed"
+    ],
+    "description": {
+      "bg": "Резерват над Бачково с маркирани пътеки – лесен кръгов преход (~5 км) с гледки към червените скали.",
+      "en": "Reserve above Bachkovo with marked trails – an easy ~5 km loop with views of the red cliffs."
+    },
+    "address": "над с. Бачково",
+    "lat": 41.904702,
+    "lng": 24.867061,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Свободен достъп само по маркираните пътеки",
+      "en": "Always accessible, marked trails only"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  },
+  {
+    "id": "kuklen-monastery",
+    "name": {
+      "bg": "Кукленски манастир „Св. Св. Козма и Дамян“",
+      "en": "Kuklen Monastery 'Sts Kozma & Damyan'"
+    },
+    "category": "daytrip",
+    "tags": [
+      "outdoor",
+      "free",
+      "chill",
+      "car-needed"
+    ],
+    "description": {
+      "bg": "Тих манастир в гората над Куклен, на 25 мин. от Пловдив – кратко бягство сред природата.",
+      "en": "Quiet monastery in the woods above Kuklen, 25 min from Plovdiv – a short escape into nature."
+    },
+    "address": "край гр. Куклен",
+    "lat": 42.02485,
+    "lng": 24.761216,
+    "hours": {
+      "mon": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "sun": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "",
+      "en": ""
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Вход свободен",
+      "en": "Free entry"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "estimate"
+  },
+  {
+    "id": "todoroff-winery",
+    "name": {
+      "bg": "Винарна Тодоров (Todoroff)",
+      "en": "Todoroff Winery"
+    },
+    "category": "daytrip",
+    "tags": [
+      "indoor",
+      "drinks",
+      "booking",
+      "date",
+      "car-needed"
+    ],
+    "description": {
+      "bg": "Бутикова винарна в Брестовица, на 25 мин. от града – дегустации и вино с изглед към лозята.",
+      "en": "Boutique winery in Brestovitsa, 25 min from town – tastings and wine with a vineyard view."
+    },
+    "address": "ул. Генерал Гурко 1, с. Брестовица",
+    "lat": 42.08392,
+    "lng": 24.59273,
+    "hours": {
+      "mon": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "tue": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "wed": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "thu": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "fri": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "sat": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "sun": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    "hoursNote": {
+      "bg": "Дегустации само с предварителна резервация",
+      "en": "Tastings by reservation only"
+    },
+    "seasonal": null,
+    "price": 2,
+    "priceNote": {
+      "bg": "Дегустации от ~10–20 €",
+      "en": "Tastings from ~€10–20"
+    },
+    "indoor": true,
+    "bookingRequired": true,
+    "phone": "+359 897 853 985",
+    "website": "",
+    "verified": "estimate"
+  },
+  {
+    "id": "krichim-reservoir",
+    "name": {
+      "bg": "Язовир Кричим",
+      "en": "Krichim Reservoir"
+    },
+    "category": "daytrip",
+    "tags": [
+      "outdoor",
+      "free",
+      "summer",
+      "car-needed",
+      "chill"
+    ],
+    "description": {
+      "bg": "Планински язовир в Родопите на около 1 ч. път – пикник, плуване на диво и красив път.",
+      "en": "Mountain reservoir in the Rhodopes about 1 h away – picnics, wild swimming and a scenic drive."
+    },
+    "address": "над гр. Кричим",
+    "lat": 41.96693,
+    "lng": 24.457861,
+    "hours": null,
+    "hoursNote": {
+      "bg": "Достъпно денонощно",
+      "en": "Open 24/7"
+    },
+    "seasonal": null,
+    "price": 0,
+    "priceNote": {
+      "bg": "Безплатно",
+      "en": "Free"
+    },
+    "indoor": false,
+    "bookingRequired": false,
+    "phone": "",
+    "website": "",
+    "verified": "osm"
+  }
+]

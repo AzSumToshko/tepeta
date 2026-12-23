@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Tepeta share image</title>
+  <desc id="desc">Tepeta logo and the tagline From maybe to meetup.</desc>
+  <rect width="1200" height="630" fill="#080B18"/>
+  <rect width="420" height="630" fill="#FF5A3D"/>
+  <g transform="translate(18 123) scale(.75)">
+    <g fill="#FFF3DC">
+      <rect x="218" y="78" width="76" height="154" rx="38"/>
+      <rect x="218" y="78" width="76" height="154" rx="38" transform="rotate(51.4286 256 256)"/>
+      <rect x="218" y="78" width="76" height="154" rx="38" transform="rotate(102.8571 256 256)"/>
+      <rect x="218" y="78" width="76" height="154" rx="38" transform="rotate(154.2857 256 256)"/>
+      <rect x="218" y="78" width="76" height="154" rx="38" transform="rotate(205.7143 256 256)"/>
+      <rect x="218" y="78" width="76" height="154" rx="38" transform="rotate(257.1429 256 256)"/>
+      <rect x="218" y="78" width="76" height="154" rx="38" transform="rotate(308.5714 256 256)"/>
+    </g>
+    <circle cx="256" cy="256" r="92" fill="#0B1020"/>
+    <path d="M211 257l29 29 62-67" fill="none" stroke="#4CF2B1" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="500" y="294" fill="#FFF3DC" font-family="Segoe UI, Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="7">TEPETA</text>
+  <text x="505" y="373" fill="#4CF2B1" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="600">From maybe to meetup.</text>
+  <g fill="#FF5A3D" opacity=".55">
+    <circle cx="510" cy="455" r="8"/>
+    <circle cx="544" cy="455" r="8"/>
+    <circle cx="578" cy="455" r="8"/>
+    <circle cx="612" cy="455" r="8"/>
+    <circle cx="646" cy="455" r="8"/>
+    <circle cx="680" cy="455" r="8"/>
+    <circle cx="714" cy="455" r="8"/>
+  </g>
+</svg>

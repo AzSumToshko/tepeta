@@ -1,0 +1,8 @@
+# Replace with your domain. Caddy gets a free HTTPS certificate automatically.
+tepeta.example.com {
+	encode zstd gzip
+	reverse_proxy app:3000 {
+		# keep Server-Sent Events (live updates) streaming
+		flush_interval -1
+	}
+}

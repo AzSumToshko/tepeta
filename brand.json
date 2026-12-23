@@ -1,0 +1,23 @@
+{
+  "name": "Tepeta",
+  "shortName": "Tepeta",
+  "tagline": {
+    "en": "From maybe to meetup.",
+    "bg": "От „може би“ до среща."
+  },
+  "description": {
+    "en": "A private hangout planner that gets your crew from ping to plans.",
+    "bg": "Личен организатор за срещи, който превръща едно „айде?“ в общ план."
+  },
+  "colors": {
+    "primary": "#FF5A3D",
+    "primaryDark": "#C83B2D",
+    "accent": "#4CF2B1",
+    "background": "#080B18",
+    "surface": "#13182A",
+    "text": "#FFF3DC",
+    "themeColor": "#080B18",
+    "onPrimary": "#0B1020"
+  },
+  "nameRationale": "Tepeta means “the hills” in Bulgarian, grounding the app in Plovdiv while staying short and easy to say in both languages. Use #0B1020 text on #FF5A3D primary buttons for accessible contrast."
+}
