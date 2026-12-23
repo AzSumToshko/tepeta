@@ -19,7 +19,8 @@ services:
     ports:
       - "127.0.0.1:${HOST_PORT:-3420}:3000"
     labels:
-      com.centurylinklabs.watchtower.enable: "true"
+      # Only our scoped Watchtower below updates this container. No "watchtower.enable"
+      # label on purpose, so a global label-enabled Watchtower on the host leaves it alone.
       com.centurylinklabs.watchtower.scope: "tepeta"
     read_only: true
     tmpfs:
@@ -50,7 +51,7 @@ services:
     environment:
       REPO_USER: "${GHCR_USERNAME:-}"
       REPO_PASS: "${GHCR_TOKEN:-}"
-      WATCHTOWER_LABEL_ENABLE: "true"
+      WATCHTOWER_LABEL_ENABLE: "false"   # everything in scope "tepeta" except containers labelled enable=false
       WATCHTOWER_POLL_INTERVAL: "${WATCHTOWER_POLL_INTERVAL:-180}"
       WATCHTOWER_CLEANUP: "true"
       WATCHTOWER_INCLUDE_RESTARTING: "true"
